@@ -1,0 +1,47 @@
+{
+  "gitSyncId": "68c2b4815ebb5d2c5a489516_bd139577-3bb2-4565-8314-d53c11b37be0",
+  "moduleUUID": "59a02b92-a6d7-4f46-8142-9e15a3820dde",
+  "type": "UI_MODULE",
+  "unpublishedModule": {
+    "inputsForm": [
+      {
+        "children": [],
+        "id": "mvqhptlmbs",
+        "sectionName": ""
+      }
+    ],
+    "layouts": [
+      {
+        "dsl": {
+          "backgroundColor": "none",
+          "bottomRow": 609,
+          "canExtend": true,
+          "containerStyle": "none",
+          "detachFromLayout": true,
+          "dynamicBindingPathList": [],
+          "dynamicTriggerPathList": [],
+          "leftColumn": 0,
+          "minHeight": 609,
+          "parentColumnSpace": 1,
+          "parentRowSpace": 1,
+          "rightColumn": 1242,
+          "snapColumns": 64,
+          "snapRows": 124,
+          "topRow": 0,
+          "type": "CANVAS_WIDGET",
+          "version": 94,
+          "widgetId": "0",
+          "widgetName": "MainContainer"
+        }
+      }
+    ],
+    "name": "UIModule3",
+    "outputsForm": [
+      {
+        "children": [],
+        "id": "pbdamcjupg",
+        "sectionName": ""
+      }
+    ]
+  }
+}
